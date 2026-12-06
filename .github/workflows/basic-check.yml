@@ -1,0 +1,21 @@
+name: Basic CI
+
+on: [push, pull_request]
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Check that README exists
+        run: |
+          if [ ! -f README.md ]; then
+            echo "README.md is missing from the repository root."
+            exit 1
+          fi
+          echo "README.md exists."

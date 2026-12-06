@@ -1,2 +1,3 @@
 # devops-git-practice
-I want to learn Devops with AI 
+I want to learn Devops with AI
+Environment: local 

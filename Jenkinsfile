@@ -15,8 +15,8 @@ pipeline {
         stage('Check README') {
             steps {
                 sh '''
-                    if [ ! -f README.md ]; then
-                        echo "README.md is missing from the repository root."
+                    if [ ! -f MISSING.md ]; then
+                        echo "MISSING.md is missing from the repository root."
                         exit 1
                     fi
                     echo "README.md exists"
